@@ -19,7 +19,7 @@ amaZone is an Amazon clone, a website for E-commerce that allow to customers to 
     * All users can search any product  
 ## 6. User Profile(2 Day)
     * Signed up users will have their own profile where they can update their info 
-    * Every profil will be linked with it's cart   
+    * Every profil will be linked with its cart   
 ## 7. Production README (1/2 Day)
     
 
