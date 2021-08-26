@@ -2,7 +2,7 @@ Welcome to the amaZone wiki!
 
 # Design Docs
 
-* [MVP list](mvp-list)
+* [MVP List](mvp-list)
 * [Schema](Schema)
 
 
