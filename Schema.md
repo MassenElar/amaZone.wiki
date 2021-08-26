@@ -41,6 +41,7 @@
 | updated_at   | datetime  | not null                       |
 * commenter_id indexed and belongs to a user
 * product_id belongs to a product 
+
 // some column may be added later
 
 ## Ratings 
@@ -55,6 +56,7 @@
 
 * rater_id indexed and references users
 * product_id references products 
+
 // some column may be changed later
 
 ## Cart Table 
