@@ -18,5 +18,9 @@
 ## Ratings 
 * POST /api/ratings: rate a product  
 * PATCH /api/ratings/:id update an existing rating 
+## Cart
+* GET /api/carts/user_id: return a user's cart 
+* POST /api/carts/user_id: update a user's cart
+* DELETE /api/carts/user_id: delete a user's cart  
 
 // Note: Comments and Ratings will not have a GET route we will get this routes using jbuilder on products show 
