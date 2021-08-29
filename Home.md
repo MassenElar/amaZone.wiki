@@ -5,7 +5,7 @@ Welcome to the amaZone wiki!
 * [MVP List](mvp-list)
 * [Schema](Schema)
 * [Backend Routes](backend-routes)
-* [State Shape](state)
+* [State Shape](State)
 
 
 
