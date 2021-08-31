@@ -1,4 +1,4 @@
-# Organization for Frontend Component 
+# Frontend Components 
 * Root
    *  App 
       * `NavBar`
