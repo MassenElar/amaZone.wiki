@@ -9,8 +9,8 @@ amaZone is an Amazon clone, a website for E-commerce that allow to customers to 
 * Users can not comment or rate products unless they are logged in.
 * Users can add to cart only if they are logged in.
 ## 3. Products(2 Day) 
-* The landing page will display products 
-* Each product will have his show page to display more details 
+* The landing page will display products each product will have(name, price, picture)
+* Each product will have his show page to display more details(name, price, picture, description,  inventory) 
 ## 4. Cart(1 Day) 
 * Logged in users can add items to the cart to check out 
 * Logged in users can remove items from their cart
