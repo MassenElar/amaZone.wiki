@@ -20,19 +20,29 @@
 |:------------------:|:---------:|-----------------------------------|
 | id                 | integer   | not null, primary key             |
 | product_name       | string    | not null, indexed                 |
-| product_category   | string    | not null, indexed                 |
+| category_id        | integer   | not null, indexed                 |
 | product_desciption | text      | not null                          |
 | product_inventory  | integer   | not null                          |
 | product_price      | decimal   | not null                          |
 | seller_id          | integer   | not null, indexed, foreign key    |
 | created_at         | datetime  | not null                          |
 | updated_at         | datetime  | not null                          |
-* index on `product_category` 
+* index on `category_id` 
 * index on `product_name`
 * index on `seller_id`
 
 
-// I may add a seller table later 
+// I may add a seller table later
+
+## Product Category 
+|     col name    | data type | details                   |
+|:---------------:|:---------:|---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | string    | not null, indexed, unique |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  | 
+* Category has many products 
+
 ## Reviews 
 |   col name   | data type | details                                |
 |:------------:|:---------:|----------------------------------------|
