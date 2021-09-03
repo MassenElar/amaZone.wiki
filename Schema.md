@@ -11,9 +11,8 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-
-* email indexed, unique: true  
-* session_token indexed, unique: true.
+* index on `email, unique: true`  
+* index on `session_token, unique: true`
 
 ## Products
 
@@ -23,12 +22,15 @@
 | product_name       | string    | not null, indexed                 |
 | product_category   | string    | not null, indexed                 |
 | product_desciption | text      | not null                          |
+| product_inventory  | integer   | not null                          |
 | product_price      | decimal   | not null                          |
 | seller_id          | integer   | not null, indexed, foreign key    |
 | created_at         | datetime  | not null                          |
 | updated_at         | datetime  | not null                          |
-* product_name, product_category, indexed 
-* seller_id, indexed
+* index on `product_category` 
+* index on `product_name`
+* index on `seller_id`
+
 
 // I may add a seller table later 
 ## Reviews 
@@ -42,25 +44,25 @@
 | product_id   | integer   | not null, indexed, foreign key         |
 | created_at   | datetime  | not null                               |
 | updated_at   | datetime  | not null                               |
-* reviewer_id indexed and belongs to a user   
-* product_id belongs to a product
+* index on `[reviwer_id, product_id], unique: true`   
 * reviews belong to a product
 * reviews belong to a user  
  
  
 ## Cart Table 
 
+// Carte table is going to be a join table from the product table and user table
+
 |  col name  | data type | details                        |
 |:----------:|:---------:|--------------------------------|
-| id         | integer   | not null, primary key          |
 | user_id    | integer   | not null, indexed, foreign key |
 | product_id | integer   | not null, indexed, foreign key |
-| quantity   | integer   | not null                       |
 | created_at | datetime  | not null                       |
 | updated_at | datetime  | not null                       |
+* index on `user_id`
+* index on `product_id` 
 
-* user_id indexed and references users 
-* cart has many products
+
 
 
 
