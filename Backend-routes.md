@@ -17,9 +17,9 @@
 * `POST /api/products/product_id/reviews`: create a new review 
 * `PATCH /api/products/product_id/reviews/:id` update existing review 
 * `DELETE /api/products/product_id/reviews/:id` delete existing review   
-## Cart
-* `GET /api/cart`: returns a current user cart 
-* `POST /api/cart/:id`: update a current user cart
-* `DELETE /api/cart/:id`: delete a current user cart  
+## Cart items
+* `GET /api/cart_items`: returns a current user cart items
+* `POST /api/cart_items/:id`: update a current user cart item(update quantity)
+* `DELETE /api/cart_items/:id`: delete a current user cart item  
 
 // Note: review will not have a GET route we will get this routes using jbuilder on products show 
