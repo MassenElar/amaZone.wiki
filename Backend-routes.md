@@ -13,6 +13,7 @@
 * `GET /api/products/:id` returns the product with the given id and will include all details about the product(name, price, description, inventory, picture, reviews) 
 * `GET /api/products/search` searches content of products and returns matching products  
 ## Reviews 
+* `GET /api/products/product_id/reviews`: returns all product reviews   
 * `POST /api/products/product_id/reviews`: create a new review 
 * `PATCH /api/products/product_id/reviews/:id` update existing review 
 * `DELETE /api/products/product_id/reviews/:id` delete existing review   
