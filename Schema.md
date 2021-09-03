@@ -47,8 +47,8 @@
 |   col name   | data type | details                                |
 |:------------:|:---------:|----------------------------------------|
 | id           | integer   | not null, primary key                  |
-| title        | string    | not null                               |
-| body         | text      | not null                               |
+| title        | string    |                                        |
+| body         | text      |                                        |
 | rating       | integer   | not null                               |
 | reviewer_id  | integer   | not null, indexed, foreign key         |
 | product_id   | integer   | not null, indexed, foreign key         |
