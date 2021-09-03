@@ -48,19 +48,20 @@
 * reviews belong to a product
 * reviews belong to a user  
  
- 
-## Cart Table 
 
-// Carte table is going to be a join table from the product table and user table
+## Cart Items
 
-|  col name  | data type | details                        |
-|:----------:|:---------:|--------------------------------|
-| user_id    | integer   | not null, indexed, foreign key |
-| product_id | integer   | not null, indexed, foreign key |
-| created_at | datetime  | not null                       |
-| updated_at | datetime  | not null                       |
+|  col name    | data type | details                        |
+|:------------:|:---------:|--------------------------------|
+| id           | integer   | not null, primary key          |
+| user_id      | integer   | not null, indexed, foreign key |
+| product_id   | integer   | not null, indexed, foreign key |
+| quantity     | integer   | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
 * index on `user_id`
-* index on `product_id` 
+* index on `product_id`
 
 
 
