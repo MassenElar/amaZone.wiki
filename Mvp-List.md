@@ -11,7 +11,7 @@ amaZone is an Amazon clone, a website for E-commerce that allow to customers to 
 ## 3. Products(2 Day) 
 * The landing page will display products each product will have(name, price, picture)
 * Each product will have his show page to display more details(name, price, picture, description,  inventory) 
-## 4. Cart(1 Day) 
+## 4. Cart(2 Day) 
 * Logged in users can add items to the cart to check out 
 * Logged in users can remove items from their cart
 * logged in users can empty their cart. 
@@ -19,7 +19,7 @@ amaZone is an Amazon clone, a website for E-commerce that allow to customers to 
 * Logged in users can add, update or delete his review on any product  
 * Logged in users can rate any product
 * Other users will be able to see reviews  
-## 6. Search Product(1 Day)
+## 6. Search Product(2 Day)
 * All users can search any product
 * Search can be performed using product name or category  
 ## 7. Production README (1/2 Day)
