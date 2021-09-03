@@ -5,25 +5,21 @@
         * `NavLinks`
         * `SearchBar`
         * `CurrentUserName` if not logged in `Singing In`
-        * `ShoppingCart`
       * [Component]
 ***
 The following App routes will render components as [Component]
 # if logged in 
-* `/users/:userId` - user profile 
-  * `userInfo`
-  * `Cart`
-* `/users/:userId/edit` - update user info 'name...'
-  * `userInfoUpdate`
-     * `updateForm`
 * `/product/:productId` - product show 
   * `ProductDetails`
-  * `Rating` - rating that belongs to the current product 
-  * `CommentsIndex` - reviews that belong the current product 
-     * `CommentIndexItem`
-* `/cart/:cartId/edit` - update cart 
+  * `ProductIndex`
+     * `productIndexIitem`
+  * `ReviewsIndex` - reviews that belong the current product 
+     * `ReviewsIndexItem`
+* `/reviews/new` - add a new a review 
+  * `ReviewsForm`
+* `/cart/edit` - update cart 
   * `ProductIndex` - products related to the current user 
-
+* `/cart/show` - route for the cart 
 ***
 
 # Either
@@ -35,10 +31,20 @@ The following App routes will render components as [Component]
      * `ProductsIndex`
 
 ***
+# if Logged Out  
+* `/login`
+   * `sessionForm`
+* `/signup`
+   * `sessionForm`
+***
+
 The NavBar will be not be rendered for the the following routes 
 # if not logged in 
 * `/login`
 * `/signup`
+
+
+
      
 
 
