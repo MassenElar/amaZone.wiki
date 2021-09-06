@@ -6,7 +6,7 @@
 |:---------------:|:---------:|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
-| username        | string    | not null, indexed                  |
+| username        | string    | not null, indexed         |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
@@ -21,7 +21,7 @@
 |:------------------:|:---------:|-----------------------------------|
 | id                 | integer   | not null, primary key             |
 | product_name       | string    | not null, indexed                 |
-| category_id        | integer   | not null, indexed                 |
+| category_id        | integer   | not null, indexed, foreign key    |
 | product_desciption | text      | not null                          |
 | product_inventory  | integer   | not null                          |
 | product_price      | decimal   | not null                          |
